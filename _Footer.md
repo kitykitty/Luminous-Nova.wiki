@@ -1,1 +1,1 @@
-d
+[Donate Here to support Luminous Nova and get Premium features](https://ko-fi.com/luminousnova)
