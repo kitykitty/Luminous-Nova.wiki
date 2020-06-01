@@ -4,3 +4,5 @@ We hope that this github helps you understand the bot a bit more and if anything
 
 ### donation station
 [Donate here](https://github.com/kitykitty/Luminous-Nova/tree/master/.github)
+### guide
+* [config](https://github.com/kitykitty/Luminous-Nova/wiki/redirect)
