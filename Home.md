@@ -8,10 +8,15 @@ Bot Features:
 
 
 Custom embed support
+
 PM welcome messages
+
 PM/AM nicknaming support
+
 Partnership & affiliate counter
+
 Blacklist support & partnership cool-downs
+
 And a lot more to come!
 
 
