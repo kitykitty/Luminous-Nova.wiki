@@ -1,1 +1,1 @@
-[Donate Here to support Luminous Nova and get Premium features](https://ko-fi.com/luminousnova)
+[Join the support discord server for more help](https://discord.gg/fywsdda)
