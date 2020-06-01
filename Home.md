@@ -15,9 +15,6 @@ Luminous Nova is a brand new partnership bot made by bakabaka.bunbun#3210 that *
 
 ### **Invites**
 
-Use this link to invite your bot to your server:  
+Use this link to invite the bot to your server:  
 https://discord.com/api/oauth2/authorize?client_id=711428816127393844&permissions=470150208&scope=bot
-
-Join our official support server if you need assistance:  
-https://discord.gg/pPpQHkC
 
